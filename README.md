@@ -1,4 +1,4 @@
-# 📚 Top-N Book Recommendation System (Book-Crossing Dataset)
+# Top-N Book Recommendation System (Book-Crossing Dataset)
 
 Aplikasi web interaktif berbasis **Streamlit** untuk merekomendasikan buku terbaik (*Top-N Recommendations*) menggunakan pendekatan *Predictive Scoring* dari model klasifikasi kepuasan pembaca.
 
@@ -9,7 +9,7 @@ Proyek ini disusun sebagai tugas mata kuliah **Data Mining and Visualization** �
 
 ---
 
-## 🎯 Ringkasan Metodologi
+## Ringkasan Metodologi
 
 1. **Data Cleaning & Aggregation (`BX-Books`, `BX-Book-Ratings`, `BX-Users`)**
    * Pembersihan anomali usia pembaca dan tahun terbit buku.
@@ -27,7 +27,7 @@ Proyek ini disusun sebagai tugas mata kuliah **Data Mining and Visualization** �
 
 ---
 
-## 📂 Struktur Repository
+## Struktur Repository
 
 ```text
 ├── app.py                      # Kode utama antarmuka aplikasi Streamlit
